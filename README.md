@@ -1,0 +1,2 @@
+# Singularity
+best exec sigma
